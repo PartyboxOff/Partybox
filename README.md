@@ -1,2 +1,2 @@
-# Partybox
-C’est un site qui propose quelque jeux en groupe, un système de vote et plus
+# Party-Box
+It will be a game
